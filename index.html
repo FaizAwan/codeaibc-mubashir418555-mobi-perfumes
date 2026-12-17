@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBI PERFUMES</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/app.js"></script>
+</head>
+<body>
+    <header class="top-bar">
+        <a href="index.html" class="logo">MOBI PERFUMES</a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html?cat=men">Men</a>
+            <a href="category.html?cat=women">Women</a>
+            <a href="category.html?cat=attar">Attar</a>
+            <a href="category.html?cat=oud">Oud Collection</a>
+            <a href="sale.html">Sale</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="icons">
+            <button class="icon-btn" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 015.29 13.71l5 5-1.42 1.42-5-5A8 8 0 1110 2zm0 2a6 6 0 100 12 6 6 0 000-12z"/></svg></button>
+            <a href="cart.html" class="icon-btn" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M7 4h-2l-1 2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2h-12l1.1-2h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 1 0 00-.89-1.48h-14z"/></svg></a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="./assets/hero-bottle.jpg" alt="Luxury perfume bottle" class="hero-img">
+        <div class="hero-text">
+            <h1>MOBI PERFUMES</h1>
+            <p>Luxury scents for every moment</p>
+            <a href="category.html" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="home-sections">
+        <h2 class="section-title">Best Sellers</h2>
+        <div class="product-grid" id="bestSellers"></div>
+
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="product-grid" id="newArrivals"></div>
+
+        <h2 class="section-title">On Sale</h2>
+        <div class="product-grid" id="onSale"></div>
+    </section>
+
+    <footer class="site-footer">
+        <p>Created by Muhammad Mubashir Ameen Sanjrani Baloch</p>
+    </footer>
+
+    <!-- Search modal (hidden) -->
+    <div id="searchModal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button id="closeSearch" class="icon-btn" aria-label="Close search">
+                <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+            <input type="text" id="searchInput" placeholder="Search perfumes..." />
+            <ul id="searchResults" class="search-results"></ul>
+        </div>
+    </div>
+</body>
+</html>

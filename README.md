@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-mobi-perfumes
-MOBI PERFUMES by Munashir Sanjrani
+# MOBI PERFUMES
+
+Built by **Munashir Sanjrani** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/mobi-perfumes/
